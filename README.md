@@ -30,6 +30,11 @@ I build analysis methods for single-cell and multi-omics data, and I contribute 
 | [galaxyproject/tools-iuc](https://github.com/galaxyproject/tools-iuc) | Author of the **scDblFinder** Galaxy tool for doublet detection in single-cell RNA-seq ([#8883](https://github.com/galaxyproject/tools-iuc/pull/8883)); fixed a **1-second HTTP read timeout** in the sra-tools wrappers that could make SRA downloads fail ([#8977](https://github.com/galaxyproject/tools-iuc/pull/8977)); made the MultiQC wrapper **stage Qualimap RNA-seq output and pair Qualimap files by sample** ([#8975](https://github.com/galaxyproject/tools-iuc/pull/8975)); exposed **LSD2 molecular-dating options** (`--date-tip`, `--date-ci`, and others) in the IQ-TREE wrapper for both date sources ([#8978](https://github.com/galaxyproject/tools-iuc/pull/8978)) |
 | [IGS/gEAR](https://github.com/IGS/gEAR) | Added a **single-nucleus RNA-seq dataset type** to the gEAR gene expression portal ([#1363](https://github.com/IGS/gEAR/pull/1363)) |
 
+**In review**
+
+- [Genentech/gReLU](https://github.com/Genentech/gReLU): made TF-MoDISco ISM attributions **handle zero or negative model predictions**, with an opt-in `ism_compare_func` and a clear error instead of NaNs ([#213](https://github.com/Genentech/gReLU/pull/213), addresses [#80](https://github.com/Genentech/gReLU/issues/80))
+- [Genentech/phase1b](https://github.com/Genentech/phase1b): corrected the **futility stopping rule** in the posterior probability design vignette to match `ocPostprob()` ([#157](https://github.com/Genentech/phase1b/pull/157), closes [#151](https://github.com/Genentech/phase1b/issues/151))
+
 ---
 
 ## Software
