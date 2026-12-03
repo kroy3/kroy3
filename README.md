@@ -1,105 +1,92 @@
-# Kushal Raj Roy
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Kushal Raj Roy, computational biologist and PhD student at the University of Iowa. I study the inner ear with single-nucleus RNA-seq and build the open-source tools that analysis needs."/>
+</p>
 
-I am a **computational biologist** and a PhD student in the iBio program at the University of Iowa, where I study the cochlea using single-nucleus RNA-seq. I also founded **Genoproteomics**, a precision medicine venture that brings together multi-omics, structural biology, and AI.
+<p align="center">
+  <a href="https://linkedin.com/in/kroy3"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://orcid.org/0000-0002-4664-7462"><img src="assets/link-orcid.svg" height="40" alt="ORCID 0000-0002-4664-7462"/></a>
+  &nbsp;
+  <a href="https://decant.readthedocs.io/en/latest/"><img src="assets/link-decant.svg" height="40" alt="Decant documentation"/></a>
+</p>
 
-I build analysis methods for single-cell and multi-omics data, and I contribute to open-source bioinformatics tools. Open science, reproducible research, and mentorship matter to me.
+<img src="assets/research.svg" width="100%" alt="Current work: a QC and analysis pipeline for single-nucleus RNA-seq of the cochlea, from tissue to nuclei, droplet capture, a QC'd count matrix, and cell types and immune states."/>
 
-[LinkedIn](https://linkedin.com/in/kroy3) · [ORCID](https://orcid.org/0000-0002-4664-7462)
+## Open source
 
-<br clear="right" />
+<img src="assets/stats.svg" width="100%" alt="11 merged pull requests, 5 upstream projects, 1 Galaxy tool authored, 6 papers in 2026."/>
 
----
+<p>
+  <a href="https://github.com/nf-core/scdownstream/pulls?q=is%3Apr+author%3Akroy3"><img src="assets/pr-scdownstream.svg" width="49%" alt="nf-core/scdownstream: 4 merged PRs. Custom CellTypist models, gene annotation, sex-prediction QC, GRNBoost2 networks."/></a>
+  <a href="https://github.com/galaxyproject/tools-iuc/pulls?q=is%3Apr+author%3Akroy3"><img src="assets/pr-tools-iuc.svg" width="49%" alt="galaxyproject/tools-iuc: 4 merged PRs. Authored the scDblFinder tool, SRA timeout fix, MultiQC with Qualimap, IQ-TREE dating options."/></a>
+  <a href="https://github.com/scverse/scanpy/pull/4497"><img src="assets/pr-scanpy.svg" width="49%" alt="scverse/scanpy: 1 merged PR. Clear error for missing ranked genes."/></a>
+  <a href="https://github.com/IGS/gEAR/pull/1363"><img src="assets/pr-gear.svg" width="49%" alt="IGS/gEAR: 1 merged PR. snRNA-seq dataset type."/></a>
+  <a href="https://github.com/Genentech/gReLU/pull/213"><img src="assets/pr-grelu.svg" width="49%" alt="Genentech/gReLU: 1 merged PR. ISM attributions for zero or negative predictions."/></a>
+  <a href="https://github.com/Genentech/phase1b/pull/157"><img src="assets/pr-phase1b.svg" width="49%" alt="Genentech/phase1b: 1 PR in review. Futility stopping-rule fix."/></a>
+</p>
 
-## Currently
+<details>
+<summary><b>Every pull request</b></summary>
+<br/>
 
-- Developing a QC and analysis pipeline for **single-nucleus RNA-seq in cochlear immunology**, characterizing cell-type-specific transcriptional response and immune cell populations in the inner ear.
-<p align="center"><img src="cochlear_snrna_sketch.png" width="420" alt="Multi-omics integration: layered molecular data converging through a graph network into clustered embeddings"/></p>
-
----
-
-## Open-source contributions
-
-| Merged pull requests | Upstream projects | Tools authored | Packages maintained |
-|:---:|:---:|:---:|:---:|
-| **11** | **5** | **1** | **2** |
-
-| Project | Contribution |
+| Project | Pull request |
 |---|---|
-| [scverse/scanpy](https://github.com/scverse/scanpy) | Made `sc.tl.filter_rank_genes_groups` **raise a clear error when ranked genes are missing from `adata`** ([#4497](https://github.com/scverse/scanpy/pull/4497), fixes [#1487](https://github.com/scverse/scanpy/issues/1487)) |
-| [nf-core/scdownstream](https://github.com/nf-core/scdownstream) | Added support for **custom CellTypist model files** (local paths or URLs) in the `--celltypist_model` parameter of the single-cell downstream analysis pipeline ([#384](https://github.com/nf-core/scdownstream/pull/384)); added an optional **gene annotation step** that adds biotype and chromosome to the final AnnData, from a GTF or MyGene.info ([#394](https://github.com/nf-core/scdownstream/pull/394), closes [#173](https://github.com/nf-core/scdownstream/issues/173)); added an optional **per-sample sex prediction** QC step from chrY and XIST counts ([#423](https://github.com/nf-core/scdownstream/pull/423), closes [#171](https://github.com/nf-core/scdownstream/issues/171)); added optional **GRNBoost2 gene regulatory network inference** per cluster or group, written to the final AnnData ([#424](https://github.com/nf-core/scdownstream/pull/424), closes [#119](https://github.com/nf-core/scdownstream/issues/119)) |
-| [galaxyproject/tools-iuc](https://github.com/galaxyproject/tools-iuc) | Author of the **scDblFinder** Galaxy tool for doublet detection in single-cell RNA-seq ([#8883](https://github.com/galaxyproject/tools-iuc/pull/8883)); fixed a **1-second HTTP read timeout** in the sra-tools wrappers that could make SRA downloads fail ([#8977](https://github.com/galaxyproject/tools-iuc/pull/8977)); made the MultiQC wrapper **stage Qualimap RNA-seq output and pair Qualimap files by sample** ([#8975](https://github.com/galaxyproject/tools-iuc/pull/8975)); exposed **LSD2 molecular-dating options** (`--date-tip`, `--date-ci`, and others) in the IQ-TREE wrapper for both date sources ([#8978](https://github.com/galaxyproject/tools-iuc/pull/8978)) |
-| [IGS/gEAR](https://github.com/IGS/gEAR) | Added a **single-nucleus RNA-seq dataset type** to the gEAR gene expression portal ([#1363](https://github.com/IGS/gEAR/pull/1363)) |
-| [Genentech/gReLU](https://github.com/Genentech/gReLU) | Made TF-MoDISco ISM attributions **handle zero or negative model predictions**, with an opt-in `ism_compare_func` and a clear error instead of NaNs ([#213](https://github.com/Genentech/gReLU/pull/213), addresses [#80](https://github.com/Genentech/gReLU/issues/80)) |
+| nf-core/scdownstream | [#384](https://github.com/nf-core/scdownstream/pull/384) custom CellTypist model files (local path or URL) |
+| | [#394](https://github.com/nf-core/scdownstream/pull/394) optional gene annotation step: biotype and chromosome from a GTF or MyGene.info (closes [#173](https://github.com/nf-core/scdownstream/issues/173)) |
+| | [#423](https://github.com/nf-core/scdownstream/pull/423) optional per-sample sex prediction from chrY and XIST counts (closes [#171](https://github.com/nf-core/scdownstream/issues/171)) |
+| | [#424](https://github.com/nf-core/scdownstream/pull/424) optional GRNBoost2 gene regulatory networks per cluster or group (closes [#119](https://github.com/nf-core/scdownstream/issues/119)) |
+| galaxyproject/tools-iuc | [#8883](https://github.com/galaxyproject/tools-iuc/pull/8883) new scDblFinder tool for single-cell doublet detection |
+| | [#8977](https://github.com/galaxyproject/tools-iuc/pull/8977) fixed a 1-second HTTP read timeout that could fail SRA downloads |
+| | [#8975](https://github.com/galaxyproject/tools-iuc/pull/8975) MultiQC stages Qualimap RNA-seq output and pairs files by sample |
+| | [#8978](https://github.com/galaxyproject/tools-iuc/pull/8978) LSD2 molecular-dating options in the IQ-TREE wrapper |
+| scverse/scanpy | [#4497](https://github.com/scverse/scanpy/pull/4497) `filter_rank_genes_groups` raises a clear error for missing genes (fixes [#1487](https://github.com/scverse/scanpy/issues/1487)) |
+| IGS/gEAR | [#1363](https://github.com/IGS/gEAR/pull/1363) single-nucleus RNA-seq dataset type |
+| Genentech/gReLU | [#213](https://github.com/Genentech/gReLU/pull/213) TF-MoDISco ISM handles zero or negative predictions, opt-in `ism_compare_func` (addresses [#80](https://github.com/Genentech/gReLU/issues/80)) |
+| Genentech/phase1b | [#157](https://github.com/Genentech/phase1b/pull/157) *in review:* futility stopping rule in the vignette now matches `ocPostprob()` (closes [#151](https://github.com/Genentech/phase1b/issues/151)) |
 
-**In review**
-
-- [Genentech/phase1b](https://github.com/Genentech/phase1b): corrected the **futility stopping rule** in the posterior probability design vignette to match `ocPostprob()` ([#157](https://github.com/Genentech/phase1b/pull/157), closes [#151](https://github.com/Genentech/phase1b/issues/151))
-
----
+</details>
 
 ## Software
 
-| | |
-|---|---|
-| **[Decant](https://github.com/kroy3/Decant)** | R package for ambient RNA decontamination and contamination-aware differential expression in scRNA-seq and snRNA-seq. In development; results so far are on simulated data. |
-| **[GeoShift](https://github.com/kroy3/GeoShift)** | Python package for cross-geometry pretraining of E(3)-equivariant graph neural networks. Code for the *AIP Advances* paper below. |
+<a href="https://github.com/kroy3/Decant"><img src="assets/decant.svg" width="100%" alt="Decant: an experimental R package for ambient RNA decontamination in scRNA-seq and snRNA-seq, with a differential expression test that models ambient RNA instead of subtracting it."/></a>
 
----
-
-## Education
-
-| | |
-|---|---|
-| **University of Iowa** | PhD in progress, Integrated Biology (iBio) |
-| **University of Houston** | MSc, Biochemistry |
-| **Savitribai Phule Pune University** | BSc, Microbiology |
-
----
+<p>
+  <a href="https://github.com/kroy3/GeoShift"><img src="assets/proj-geoshift.svg" width="49%" alt="GeoShift: Python package for cross-geometry pretraining of E(3)-equivariant graph networks. Code for the AIP Advances 2026 paper."/></a>
+  <a href="https://github.com/kroy3/ReactionForge"><img src="assets/proj-reactionforge.svg" width="49%" alt="ReactionForge: graph neural network for Suzuki-Miyaura yield prediction with calibrated uncertainty. R squared 0.835 on 1,728 held-out reactions."/></a>
+</p>
 
 ## Publications
 
-**Peer-reviewed journal articles**
+<p>
+  <a href="https://doi.org/10.1063/5.0317737"><img src="assets/pub-geoshift.svg" width="49%" alt="Cross-Geometry Pretraining for Equivariant Neural Networks. AIP Advances, 2026."/></a>
+  <a href="https://doi.org/10.1016/j.daai.2026.100100"><img src="assets/pub-agentic.svg" width="49%" alt="Leveraging Agentic AI in Human-Computer Co-Creation. Design and Artificial Intelligence, 2026."/></a>
+  <a href="https://doi.org/10.2478/ebtj-2026-0005"><img src="assets/pub-protein.svg" width="49%" alt="Protein Function Prediction with Pretrained Transformers. Eurobiotech Journal, 2026."/></a>
+  <a href="https://doi.org/10.1016/j.abst.2026.06.003"><img src="assets/pub-mirna.svg" width="49%" alt="miRNA-mRNA Multi-omics Integration in Breast Cancer Staging. Advances in Biomarker Sciences and Technology 9(1)."/></a>
+  <a href="https://doi.org/10.1504/IJCAST.2026.10079754"><img src="assets/pub-reactionforge.svg" width="49%" alt="ReactionForge: A Temporal Graph Network for Suzuki-Miyaura Yield Prediction. IJCAST, 2026, forthcoming."/></a>
+  <a href="https://doi.org/10.1504/IJCAST.2026.10079563"><img src="assets/pub-nipd.svg" width="49%" alt="Machine Learning Driven Catalyst Selection: Nickel's Advantage Over Palladium. IJCAST, 2026, forthcoming."/></a>
+</p>
 
-- **Cross-Geometry Pretraining for Equivariant Neural Networks: Improving Molecular Property Prediction Under Computational Constraints.**
-  *AIP Advances* 16(10), 105006, 2026. [10.1063/5.0317737](https://doi.org/10.1063/5.0317737) · [Code](https://github.com/kroy3/GeoShift)
+<details>
+<summary><b>Full citations</b></summary>
+<br/>
 
-- **Leveraging Agentic AI in Human-Computer Co-Creation: Cognitive Barriers, Trust Dynamics, and the Directive-Delegation Spectrum.**
-  *Design and Artificial Intelligence*, 100100, 2026. [10.1016/j.daai.2026.100100](https://doi.org/10.1016/j.daai.2026.100100)
+- **Cross-Geometry Pretraining for Equivariant Neural Networks: Improving Molecular Property Prediction Under Computational Constraints.** *AIP Advances* 16(10), 105006, 2026. [10.1063/5.0317737](https://doi.org/10.1063/5.0317737) · [code](https://github.com/kroy3/GeoShift)
+- **Leveraging Agentic AI in Human-Computer Co-Creation: Cognitive Barriers, Trust Dynamics, and the Directive-Delegation Spectrum.** *Design and Artificial Intelligence*, 100100, 2026. [10.1016/j.daai.2026.100100](https://doi.org/10.1016/j.daai.2026.100100)
+- **Protein Function Prediction with Pretrained Transformers: Performance, Pitfalls, and Practical Guidance.** *Eurobiotech Journal*, 2026. [10.2478/ebtj-2026-0005](https://doi.org/10.2478/ebtj-2026-0005)
+- **miRNA-mRNA Multi-omics Integration in Breast Cancer Staging.** *Advances in Biomarker Sciences and Technology* 9(1), 70-82. [10.1016/j.abst.2026.06.003](https://doi.org/10.1016/j.abst.2026.06.003)
+- **ReactionForge: A Temporal Graph Network for Suzuki-Miyaura Cross-Coupling Yield Prediction.** *International Journal of Complexity in Applied Science and Technology*, 2026, forthcoming. [10.1504/IJCAST.2026.10079754](https://doi.org/10.1504/IJCAST.2026.10079754) · [code](https://github.com/kroy3/ReactionForge)
+- **Machine Learning Driven Catalyst Selection: Identifying Nickel's Advantage Over Palladium for Suzuki Miyaura Cross Coupling.** *International Journal of Complexity in Applied Science and Technology*, 2026, forthcoming. [10.1504/IJCAST.2026.10079563](https://doi.org/10.1504/IJCAST.2026.10079563)
 
-- **Protein Function Prediction with Pretrained Transformers: Performance, Pitfalls, and Practical Guidance.**
-  *Eurobiotech Journal*, 2026. [10.2478/ebtj-2026-0005](https://doi.org/10.2478/ebtj-2026-0005) · Scopus-indexed
+Full record on [ORCID](https://orcid.org/0000-0002-4664-7462).
 
-- **miRNA-mRNA Multi-omics Integration in Breast Cancer Staging.**
-  *Advances in Biomarker Sciences and Technology* 9(1), 70-82. [10.1016/j.abst.2026.06.003](https://doi.org/10.1016/j.abst.2026.06.003)
+</details>
 
-- **ReactionForge: A Temporal Graph Network for Suzuki-Miyaura Cross-Coupling Yield Prediction.**
-  *International Journal of Complexity in Applied Science and Technology* (Inderscience), 2026, forthcoming. [10.1504/IJCAST.2026.10079754](https://doi.org/10.1504/IJCAST.2026.10079754) · [Code](https://github.com/kroy3/ReactionForge)
+## Toolbox
 
-- **Machine Learning Driven Catalyst Selection: Identifying Nickel's Advantage Over Palladium for Suzuki Miyaura Cross Coupling.**
-  *International Journal of Complexity in Applied Science and Technology* (Inderscience), 2026, forthcoming. [10.1504/IJCAST.2026.10079563](https://doi.org/10.1504/IJCAST.2026.10079563)
+<img src="assets/toolbox.svg" width="100%" alt="Toolbox. Languages: Python, R, Bash, SQL. Single-cell: Seurat, Scanpy, edgeR, DESeq2, STAR. Workflows: Nextflow and nf-core, Snakemake, Galaxy, Docker, Conda, SLURM. Deep learning: PyTorch, PyTorch Geometric, scikit-learn, Hugging Face Transformers. Proteomics: Waters UPLC-QDa, MassLynx, MaxQuant, STRING, Cytoscape. Structure: PyMOL, AlphaFold2. Data and infrastructure: Pandas, NumPy, Matplotlib, Plotly, Jupyter, Git, GitHub Actions, AWS."/>
 
-Full record: [ORCID 0000-0002-4664-7462](https://orcid.org/0000-0002-4664-7462)
+## Path
 
----
+<img src="assets/path.svg" width="100%" alt="Sylhet, Bangladesh; BSc Microbiology at Savitribai Phule Pune University; MSc Biochemistry at the University of Houston; PhD in Integrated Biology at the University of Iowa."/>
 
-## Tools
-
-| | |
-|---|---|
-| **Languages** | Python · R · Bash · SQL |
-| **ML / Deep learning** | PyTorch · PyTorch Geometric · scikit-learn · HuggingFace Transformers |
-| **Single-cell & genomics** | Seurat · Scanpy · edgeR · DESeq2 · STAR · Snakemake · Nextflow / nf-core · Galaxy (planemo) |
-| **Omics & proteomics** | Waters UPLC-QDa · MassLynx · MaxQuant · STRING · Cytoscape |
-| **Data science** | Pandas · NumPy · Matplotlib · Seaborn · Plotly · Jupyter |
-| **Infrastructure** | Git · Docker · GitHub Actions · Conda · SLURM · AWS (S3/EC2) |
-| **Structural biology** | PyMOL · AlphaFold2 |
-
----
-
-## Outside the lab
-
-Playing guitar, science documentaries, the history of molecular biology, and creative visual projects. Originally from Bangladesh, currently in Iowa City, IA.
-
----
-
-<p align="left"><img src="https://github-readme-stats.vercel.app/api?username=kroy3&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" /></p>
+<p align="center"><sub>Outside the lab: guitar, science documentaries, and the history of molecular biology.</sub></p>
