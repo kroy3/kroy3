@@ -14,7 +14,7 @@
 
 ## Open source
 
-<img src="assets/stats.svg" width="100%" alt="11 merged pull requests, 5 upstream projects, 1 Galaxy tool authored, 6 papers in 2026."/>
+<img src="assets/stats.svg" width="100%" alt="11 merged pull requests, 5 upstream projects, 1 Galaxy tool authored, 7 papers in 2026."/>
 
 <p>
   <a href="https://github.com/nf-core/scdownstream/pulls?q=is%3Apr+author%3Akroy3"><img src="assets/pr-scdownstream.svg" width="49%" alt="nf-core/scdownstream: 4 merged PRs. Custom CellTypist models, gene annotation, sex-prediction QC, GRNBoost2 networks."/></a>
@@ -57,6 +57,8 @@
 
 ## Publications
 
+<a href="https://doi.org/10.1016/j.dcit.2026.100107"><img src="assets/pub-dcit.svg" width="100%" alt="Latest: Decoding Infection Through Multi-Omics: Deep Learning Architectures, Disease Applications, and Transmission Modeling. Decoding Infection and Transmission, 2026. Review."/></a>
+
 <p>
   <a href="https://doi.org/10.1063/5.0317737"><img src="assets/pub-geoshift.svg" width="49%" alt="Cross-Geometry Pretraining for Equivariant Neural Networks. AIP Advances, 2026."/></a>
   <a href="https://doi.org/10.1016/j.daai.2026.100100"><img src="assets/pub-agentic.svg" width="49%" alt="Leveraging Agentic AI in Human-Computer Co-Creation. Design and Artificial Intelligence, 2026."/></a>
@@ -70,6 +72,7 @@
 <summary><b>Full citations</b></summary>
 <br/>
 
+- **Decoding Infection Through Multi-Omics: Deep Learning Architectures, Disease Applications, and Transmission Modeling.** *Decoding Infection and Transmission*, 100107, 2026. Review. [10.1016/j.dcit.2026.100107](https://doi.org/10.1016/j.dcit.2026.100107)
 - **Cross-Geometry Pretraining for Equivariant Neural Networks: Improving Molecular Property Prediction Under Computational Constraints.** *AIP Advances* 16(10), 105006, 2026. [10.1063/5.0317737](https://doi.org/10.1063/5.0317737) · [code](https://github.com/kroy3/GeoShift)
 - **Leveraging Agentic AI in Human-Computer Co-Creation: Cognitive Barriers, Trust Dynamics, and the Directive-Delegation Spectrum.** *Design and Artificial Intelligence*, 100100, 2026. [10.1016/j.daai.2026.100100](https://doi.org/10.1016/j.daai.2026.100100)
 - **Protein Function Prediction with Pretrained Transformers: Performance, Pitfalls, and Practical Guidance.** *Eurobiotech Journal*, 2026. [10.2478/ebtj-2026-0005](https://doi.org/10.2478/ebtj-2026-0005)
