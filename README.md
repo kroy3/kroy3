@@ -22,7 +22,6 @@
   <a href="https://github.com/scverse/scanpy/pull/4497"><img src="assets/pr-scanpy.svg" width="49%" alt="scverse/scanpy: 1 merged PR. Clear error for missing ranked genes."/></a>
   <a href="https://github.com/IGS/gEAR/pull/1363"><img src="assets/pr-gear.svg" width="49%" alt="IGS/gEAR: 1 merged PR. snRNA-seq dataset type."/></a>
   <a href="https://github.com/Genentech/gReLU/pull/213"><img src="assets/pr-grelu.svg" width="49%" alt="Genentech/gReLU: 1 merged PR. ISM attributions for zero or negative predictions."/></a>
-  <a href="https://github.com/Genentech/phase1b/pull/157"><img src="assets/pr-phase1b.svg" width="49%" alt="Genentech/phase1b: 1 PR in review. Futility stopping-rule fix."/></a>
 </p>
 
 <details>
@@ -42,7 +41,6 @@
 | scverse/scanpy | [#4497](https://github.com/scverse/scanpy/pull/4497) `filter_rank_genes_groups` raises a clear error for missing genes (fixes [#1487](https://github.com/scverse/scanpy/issues/1487)) |
 | IGS/gEAR | [#1363](https://github.com/IGS/gEAR/pull/1363) single-nucleus RNA-seq dataset type |
 | Genentech/gReLU | [#213](https://github.com/Genentech/gReLU/pull/213) TF-MoDISco ISM handles zero or negative predictions, opt-in `ism_compare_func` (addresses [#80](https://github.com/Genentech/gReLU/issues/80)) |
-| Genentech/phase1b | [#157](https://github.com/Genentech/phase1b/pull/157) *in review:* futility stopping rule in the vignette now matches `ocPostprob()` (closes [#151](https://github.com/Genentech/phase1b/issues/151)) |
 
 </details>
 
