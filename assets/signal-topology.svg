@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" role="img" aria-labelledby="topo-title topo-desc">
+  <title id="topo-title">FIG 001.A — ISOLATING BIOLOGICAL SIGNAL</title>
+  <desc id="topo-desc">Schematic. Left: droplets with stochastic ambient RNA scatter obscuring three cell populations. Right: the same populations resolved into tight cluster manifolds once ambient RNA is modelled as mu = native + ambient. Decant removed 0.891 of ambient signal against 0.655 for DecontX on held-out human/mouse mixtures.</desc>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    .ink{fill:#E5E7EB}.dim{fill:#9CA3AF}.acc{fill:#00F5D4}
+    .rule{stroke:#E5E7EB;stroke-opacity:.14;fill:none}
+    .reg{stroke:#E5E7EB;stroke-opacity:.5;fill:none}
+    .amb{fill:#9CA3AF}
+    .f1{animation:fl 2.2s ease-in-out infinite}
+    .f2{animation:fl 3.1s ease-in-out .7s infinite}
+    .f3{animation:fl 2.7s ease-in-out 1.3s infinite}
+    .f4{animation:fl 3.6s ease-in-out .4s infinite}
+    @keyframes fl{0%,100%{opacity:.15}50%{opacity:.75}}
+    .j1{animation:j1 3.4s ease-in-out infinite}
+    .j2{animation:j2 4.1s ease-in-out infinite}
+    .j3{animation:j3 3.8s ease-in-out infinite}
+    @keyframes j1{50%{transform:translate(2.5px,-1.5px)}}
+    @keyframes j2{50%{transform:translate(-2px,2px)}}
+    @keyframes j3{50%{transform:translate(1.5px,2.5px)}}
+    .pt{animation:br 3.2s ease-in-out infinite}
+    .k1{animation-delay:1.05s}.k2{animation-delay:2.1s}
+    @keyframes br{0%,100%{opacity:.55}50%{opacity:1}}
+    .ctr{fill:none;stroke:#00F5D4;stroke-width:.9;stroke-dasharray:3 4;animation:flow 2.4s linear infinite}
+    .ctr2{stroke-opacity:.35;stroke-dasharray:1 5;animation-duration:4s;animation-direction:reverse}
+    @keyframes flow{to{stroke-dashoffset:-14}}
+    .arrow{stroke:#00F5D4;stroke-width:1.4;stroke-dasharray:4 3;animation:flow 1.2s linear infinite}
+    .drop{fill:none;stroke:#E5E7EB;stroke-opacity:.16}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs><pattern id="topo-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#E5E7EB" stroke-opacity=".04"/></pattern></defs>
+  <rect width="420" height="280" fill="#050505"/>
+  <rect width="420" height="280" fill="url(#topo-grid)"/>
+  <rect x="8" y="8" width="404" height="264" class="rule"/>
+  <path class="rule" d="M8 34H412M8 222H412"/>
+  <path class="reg" d="M4 8H12M8 4V12M408 8H416M412 4V12M4 272H12M8 268V276M408 272H416M412 268V276"/>
+  <text x="18" y="25" class="mono ink" font-size="10.5" letter-spacing="1">FIG 001.A — ISOLATING BIOLOGICAL SIGNAL</text>
+  <text x="402" y="25" class="mono dim" font-size="8.5" letter-spacing="1" text-anchor="end">SCHEMATIC</text>
+  <rect x="20" y="46" width="170" height="168" class="rule"/>
+  <rect x="230" y="46" width="170" height="168" class="rule"/>
+  <text x="26" y="59" class="mono dim" font-size="8" letter-spacing="1">IN ▸ DROPLETS + AMBIENT</text>
+  <text x="236" y="59" class="mono acc" font-size="8" letter-spacing="1">OUT ▸ CLUSTER MANIFOLDS</text>
+  <g>
+    <circle cx="128.2" cy="135.1" r="9" class="drop"/>
+    <circle cx="101.4" cy="147.1" r="9" class="drop"/>
+    <circle cx="79.0" cy="81.5" r="9" class="drop"/>
+    <circle cx="124.9" cy="87.8" r="9" class="drop"/>
+    <circle cx="54.0" cy="188.0" r="9" class="drop"/>
+    <circle cx="72.1" cy="95.9" r="9" class="drop"/>
+    <circle cx="79.2" cy="101.4" r="9" class="drop"/>
+  </g>
+  <g class="j1" fill="#E5E7EB" fill-opacity=".5">
+<circle cx="101.3" cy="107.2" r="1.9"/>
+<circle cx="60.6" cy="98.6" r="1.9"/>
+<circle cx="73.8" cy="99.4" r="1.9"/>
+<circle cx="63.6" cy="88.1" r="1.9"/>
+<circle cx="50.1" cy="128.5" r="1.9"/>
+<circle cx="49.6" cy="102.8" r="1.9"/>
+<circle cx="83.7" cy="93.1" r="1.9"/>
+<circle cx="97.8" cy="91.0" r="1.9"/>
+<circle cx="159.6" cy="106.8" r="1.9"/>
+<circle cx="138.8" cy="80.9" r="1.9"/>
+<circle cx="138.9" cy="68.0" r="1.9"/>
+<circle cx="118.9" cy="94.6" r="1.9"/>
+<circle cx="142.4" cy="94.4" r="1.9"/>
+<circle cx="143.4" cy="105.3" r="1.9"/>
+<circle cx="154.0" cy="123.8" r="1.9"/>
+<circle cx="160.3" cy="112.2" r="1.9"/>
+<circle cx="142.3" cy="160.1" r="1.9"/>
+<circle cx="106.4" cy="143.6" r="1.9"/>
+<circle cx="90.3" cy="154.2" r="1.9"/>
+<circle cx="94.2" cy="146.0" r="1.9"/>
+<circle cx="125.1" cy="139.6" r="1.9"/>
+<circle cx="129.1" cy="155.8" r="1.9"/>
+<circle cx="97.3" cy="162.5" r="1.9"/>
+<circle cx="85.8" cy="166.4" r="1.9"/>
+  </g>
+  <g class="j2" fill="#E5E7EB" fill-opacity=".5">
+<circle cx="50.1" cy="118.0" r="1.9"/>
+<circle cx="61.8" cy="123.6" r="1.9"/>
+<circle cx="70.7" cy="99.3" r="1.9"/>
+<circle cx="53.6" cy="97.3" r="1.9"/>
+<circle cx="67.7" cy="84.3" r="1.9"/>
+<circle cx="71.2" cy="109.9" r="1.9"/>
+<circle cx="109.9" cy="91.0" r="1.9"/>
+<circle cx="34.0" cy="82.3" r="1.9"/>
+<circle cx="154.3" cy="121.9" r="1.9"/>
+<circle cx="133.9" cy="105.1" r="1.9"/>
+<circle cx="123.7" cy="101.0" r="1.9"/>
+<circle cx="137.4" cy="90.5" r="1.9"/>
+<circle cx="159.0" cy="79.0" r="1.9"/>
+<circle cx="140.9" cy="129.6" r="1.9"/>
+<circle cx="142.3" cy="112.9" r="1.9"/>
+<circle cx="125.8" cy="68.0" r="1.9"/>
+<circle cx="118.8" cy="184.0" r="1.9"/>
+<circle cx="108.0" cy="195.1" r="1.9"/>
+<circle cx="69.7" cy="163.5" r="1.9"/>
+<circle cx="103.6" cy="155.0" r="1.9"/>
+<circle cx="125.0" cy="190.3" r="1.9"/>
+<circle cx="97.8" cy="169.1" r="1.9"/>
+<circle cx="98.7" cy="173.5" r="1.9"/>
+<circle cx="95.9" cy="188.0" r="1.9"/>
+  </g>
+  <g class="j3">
+  <g class="amb f1">
+<circle cx="38.2" cy="173.9" r="1.6"/>
+<circle cx="93.3" cy="158.3" r="1.6"/>
+<circle cx="80.1" cy="80.6" r="1.6"/>
+<circle cx="146.3" cy="133.4" r="1.6"/>
+<circle cx="176.9" cy="140.4" r="1.6"/>
+<circle cx="153.4" cy="191.4" r="1.6"/>
+<circle cx="30.1" cy="123.5" r="1.6"/>
+<circle cx="147.7" cy="76.9" r="1.6"/>
+<circle cx="158.5" cy="200.5" r="1.6"/>
+<circle cx="82.7" cy="96.4" r="1.6"/>
+<circle cx="140.2" cy="128.6" r="1.6"/>
+<circle cx="47.9" cy="191.7" r="1.6"/>
+  </g>
+  <g class="amb f2">
+<circle cx="143.3" cy="141.5" r="1.6"/>
+<circle cx="170.6" cy="183.5" r="1.6"/>
+<circle cx="122.4" cy="154.4" r="1.6"/>
+<circle cx="156.6" cy="104.3" r="1.6"/>
+<circle cx="73.6" cy="195.5" r="1.6"/>
+<circle cx="73.7" cy="190.7" r="1.6"/>
+<circle cx="119.9" cy="154.4" r="1.6"/>
+<circle cx="41.3" cy="88.9" r="1.6"/>
+<circle cx="171.2" cy="84.7" r="1.6"/>
+<circle cx="102.6" cy="195.5" r="1.6"/>
+<circle cx="113.6" cy="116.7" r="1.6"/>
+<circle cx="83.3" cy="122.9" r="1.6"/>
+  </g>
+  <g class="amb f3">
+<circle cx="104.9" cy="182.7" r="1.6"/>
+<circle cx="162.6" cy="117.3" r="1.6"/>
+<circle cx="181.4" cy="76.1" r="1.6"/>
+<circle cx="174.9" cy="193.3" r="1.6"/>
+<circle cx="128.3" cy="175.7" r="1.6"/>
+<circle cx="51.8" cy="96.7" r="1.6"/>
+<circle cx="94.5" cy="71.0" r="1.6"/>
+<circle cx="114.5" cy="198.0" r="1.6"/>
+<circle cx="177.3" cy="165.2" r="1.6"/>
+<circle cx="108.0" cy="179.0" r="1.6"/>
+<circle cx="102.1" cy="108.1" r="1.6"/>
+  </g>
+  <g class="amb f4">
+<circle cx="86.8" cy="121.1" r="1.6"/>
+<circle cx="178.7" cy="118.8" r="1.6"/>
+<circle cx="171.5" cy="193.5" r="1.6"/>
+<circle cx="142.8" cy="180.0" r="1.6"/>
+<circle cx="74.1" cy="88.9" r="1.6"/>
+<circle cx="71.3" cy="81.2" r="1.6"/>
+<circle cx="100.0" cy="174.1" r="1.6"/>
+<circle cx="164.5" cy="135.5" r="1.6"/>
+<circle cx="37.9" cy="204.0" r="1.6"/>
+<circle cx="92.6" cy="103.7" r="1.6"/>
+<circle cx="61.6" cy="94.7" r="1.6"/>
+  </g>
+  </g>
+  <path d="M195 130H221" class="arrow"/>
+  <path d="M219 126L225 130L219 134" fill="none" stroke="#00F5D4" stroke-width="1.4"/>
+  <ellipse cx="276" cy="108" rx="17" ry="14" class="ctr"/>
+  <ellipse cx="276" cy="108" rx="25" ry="21" class="ctr ctr2"/>
+  <ellipse cx="354" cy="102" rx="17" ry="14" class="ctr"/>
+  <ellipse cx="354" cy="102" rx="25" ry="21" class="ctr ctr2"/>
+  <ellipse cx="316" cy="174" rx="17" ry="14" class="ctr"/>
+  <ellipse cx="316" cy="174" rx="25" ry="21" class="ctr ctr2"/>
+  <g class="acc pt">
+<circle cx="281.9" cy="106.7" r="2"/>
+<circle cx="284.0" cy="105.4" r="2"/>
+<circle cx="260.6" cy="100.3" r="2"/>
+<circle cx="260.3" cy="112.2" r="2"/>
+<circle cx="269.0" cy="108.9" r="2"/>
+<circle cx="276.6" cy="113.2" r="2"/>
+<circle cx="279.4" cy="110.9" r="2"/>
+<circle cx="260.5" cy="112.2" r="2"/>
+<circle cx="266.1" cy="110.2" r="2"/>
+<circle cx="282.4" cy="101.1" r="2"/>
+<circle cx="274.2" cy="120.1" r="2"/>
+<circle cx="282.4" cy="104.9" r="2"/>
+<circle cx="274.9" cy="110.0" r="2"/>
+<circle cx="260.8" cy="106.5" r="2"/>
+  </g>
+  <g class="acc pt k1">
+<circle cx="359.2" cy="100.5" r="2"/>
+<circle cx="353.8" cy="102.2" r="2"/>
+<circle cx="344.1" cy="101.9" r="2"/>
+<circle cx="361.8" cy="109.2" r="2"/>
+<circle cx="356.3" cy="106.8" r="2"/>
+<circle cx="353.7" cy="110.7" r="2"/>
+<circle cx="363.2" cy="92.7" r="2"/>
+<circle cx="356.5" cy="93.2" r="2"/>
+<circle cx="359.5" cy="99.5" r="2"/>
+<circle cx="351.8" cy="91.9" r="2"/>
+<circle cx="363.8" cy="93.5" r="2"/>
+<circle cx="361.0" cy="91.7" r="2"/>
+<circle cx="350.1" cy="92.5" r="2"/>
+<circle cx="368.2" cy="107.1" r="2"/>
+  </g>
+  <g class="acc pt k2">
+<circle cx="311.1" cy="168.7" r="2"/>
+<circle cx="310.4" cy="168.3" r="2"/>
+<circle cx="324.3" cy="162.3" r="2"/>
+<circle cx="309.8" cy="169.5" r="2"/>
+<circle cx="310.6" cy="177.1" r="2"/>
+<circle cx="300.3" cy="169.3" r="2"/>
+<circle cx="314.0" cy="162.9" r="2"/>
+<circle cx="321.7" cy="172.2" r="2"/>
+<circle cx="312.7" cy="176.6" r="2"/>
+<circle cx="320.3" cy="171.9" r="2"/>
+<circle cx="328.2" cy="170.0" r="2"/>
+<circle cx="322.0" cy="171.2" r="2"/>
+<circle cx="312.5" cy="176.9" r="2"/>
+<circle cx="313.0" cy="167.5" r="2"/>
+  </g>
+  <path d="M273 108H279M276 105V111" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="303" y="94" class="mono dim" font-size="7.5" letter-spacing=".8">C01</text>
+  <path d="M351 102H357M354 99V105" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="381" y="88" class="mono dim" font-size="7.5" letter-spacing=".8">C02</text>
+  <path d="M313 174H319M316 171V177" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="343" y="160" class="mono dim" font-size="7.5" letter-spacing=".8">C03</text>
+  <text x="18" y="241" class="mono acc" font-size="9" letter-spacing=".8">▸ mu = native + ambient // MODELLED, NOT SUBTRACTED</text>
+  <text x="18" y="261" class="mono dim" font-size="8.5" letter-spacing=".6">AMBIENT REMOVAL 0.891 vs 0.655 DecontX // HELD-OUT hgmm 1k</text>
+</svg>

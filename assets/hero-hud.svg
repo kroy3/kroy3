@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">000-00 // KUSHAL RAJ ROY</title>
+  <desc id="hero-desc">Kushal Raj Roy. Computational biology, single-cell genomics and geometric AI. PhD student in Integrated Biology, University of Iowa.</desc>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    .disp{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:800}
+    .ink{fill:#E5E7EB}
+    .dim{fill:#9CA3AF}
+    .acc{fill:#00F5D4}
+    .rule{stroke:#E5E7EB;stroke-opacity:.12;fill:none}
+    .reg{stroke:#E5E7EB;stroke-opacity:.45;stroke-width:1;fill:none}
+    .ring{fill:none;stroke:#00F5D4;stroke-width:1.4;stroke-opacity:.7;transform-box:fill-box;transform-origin:center;animation:pulse 4.8s cubic-bezier(.2,.6,.3,1) infinite}
+    .r2{animation-delay:1.6s}
+    .r3{animation-delay:3.2s}
+    @keyframes pulse{0%{transform:scale(.12);opacity:1}75%{opacity:.15}100%{transform:scale(1);opacity:0}}
+    .orbit{transform-box:fill-box;transform-origin:center;animation:spin 26s linear infinite}
+    .orbit.rev{animation-duration:42s;animation-direction:reverse}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .core{animation:blink 2.4s ease-in-out infinite}
+    @keyframes blink{50%{opacity:.3}}
+    .beam{animation:scan 7s linear infinite}
+    @keyframes scan{from{transform:translateX(0)}to{transform:translateX(1040px)}}
+    .caret{animation:caret 1.1s steps(1) infinite}
+    @keyframes caret{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#E5E7EB" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="hero-glow">
+      <stop offset="0" stop-color="#00F5D4" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hero-beam" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity=".95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" fill="#050505"/>
+  <rect width="1200" height="260" fill="url(#hero-grid)"/>
+
+  <!-- frame + registration marks -->
+  <rect x="20" y="20" width="1160" height="220" class="rule"/>
+  <path class="rule" d="M20 56H1180M20 206H1180M840 56V206"/>
+  <path class="reg" d="M15 20H25M20 15V25M1175 20H1185M1180 15V25M15 240H25M20 235V245M1175 240H1185M1180 235V245M835 56H845M840 51V61M835 206H845M840 201V211M595 20H605M600 15V25M595 240H605M600 235V245"/>
+
+  <!-- top telemetry -->
+  <text x="40" y="43" class="mono acc" font-size="12" letter-spacing="2">ID ▸ KROY3</text>
+  <text x="240" y="43" class="mono dim" font-size="12" letter-spacing="2">SYS ▸ ONLINE</text>
+  <text x="1160" y="43" class="mono dim" font-size="12" letter-spacing="2" text-anchor="end">41.66N 91.53W // IOWA CITY, IA</text>
+
+  <!-- identity -->
+  <text x="60" y="126"><tspan class="mono acc" font-size="22" letter-spacing="1">000-00 //</tspan><tspan dx="16" class="disp ink" font-size="56" letter-spacing="2">KUSHAL RAJ ROY</tspan></text>
+  <text x="62" y="160" class="mono ink" font-size="14" letter-spacing="2.4" fill-opacity=".86">COMPUTATIONAL BIOLOGY • SINGLE-CELL GENOMICS • GEOMETRIC AI</text>
+  <text x="62" y="186" class="mono dim" font-size="12" letter-spacing="1.6">▸ PhD STUDENT, INTEGRATED BIOLOGY // UNIVERSITY OF IOWA<tspan class="acc caret"> ■</tspan></text>
+
+  <!-- pulse instrument -->
+  <circle cx="1010" cy="131" r="92" fill="url(#hero-glow)"/>
+  <path class="rule" d="M890 131H1130M1010 61V201"/>
+  <circle cx="1010" cy="131" r="70" class="rule"/>
+  <circle cx="1010" cy="131" r="70" class="ring"/>
+  <circle cx="1010" cy="131" r="70" class="ring r2"/>
+  <circle cx="1010" cy="131" r="70" class="ring r3"/>
+  <circle cx="1010" cy="131" r="56" fill="none" stroke="#00F5D4" stroke-opacity=".4" stroke-dasharray="2 7" class="orbit"/>
+  <circle cx="1010" cy="131" r="38" fill="none" stroke="#E5E7EB" stroke-opacity=".22" stroke-dasharray="16 6" class="orbit rev"/>
+  <circle cx="1010" cy="131" r="12" fill="none" stroke="#00F5D4" stroke-opacity=".6"/>
+  <circle cx="1010" cy="131" r="4.5" class="acc core"/>
+  <text x="1086" y="78" class="mono dim" font-size="10" letter-spacing="1.5">SIG.LOCK</text>
+  <text x="1086" y="192" class="mono acc" font-size="10" letter-spacing="1.5">NODE 01</text>
+
+  <!-- bottom telemetry -->
+  <text x="40" y="228" class="mono dim" font-size="12" letter-spacing="1.6">CH01 ▸ SINGLE-NUCLEUS <tspan class="acc">//</tspan> CH02 ▸ AMBIENT RNA <tspan class="acc">//</tspan> CH03 ▸ E(3) GEOMETRY <tspan class="acc">//</tspan> CH04 ▸ REACTION YIELD</text>
+  <text x="1160" y="228" class="mono acc" font-size="12" letter-spacing="1.6" text-anchor="end">REV 2026.12</text>
+  <rect x="40" y="205" width="80" height="2" fill="url(#hero-beam)" class="beam"/>
+</svg>
