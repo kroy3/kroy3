@@ -31,9 +31,10 @@ My data kept raising the same problem. In a single-nucleus experiment, backgroun
 
 ## Open-source contributions
 
-11 merged pull requests across 5 projects:
+15 merged pull requests across 6 projects (as of December 2026):
 
 - **nf-core/scdownstream**: custom CellTypist models ([#384](https://github.com/nf-core/scdownstream/pull/384)), gene annotation ([#394](https://github.com/nf-core/scdownstream/pull/394)), sex prediction ([#423](https://github.com/nf-core/scdownstream/pull/423)), and gene regulatory networks ([#424](https://github.com/nf-core/scdownstream/pull/424))
+- **nf-core/msproteomics**: one MSstats subject per sample in DIA experimental designs ([#34](https://github.com/nf-core/msproteomics/pull/34)), MSstats comparisons against a reference condition ([#32](https://github.com/nf-core/msproteomics/pull/32)), and two fixes to the SDRF metadata the pipeline writes ([#30](https://github.com/nf-core/msproteomics/pull/30), [#31](https://github.com/nf-core/msproteomics/pull/31))
 - **galaxyproject/tools-iuc**: a new scDblFinder doublet-detection tool ([#8883](https://github.com/galaxyproject/tools-iuc/pull/8883)), plus fixes and options for SRA downloads, MultiQC, and IQ-TREE ([#8977](https://github.com/galaxyproject/tools-iuc/pull/8977), [#8975](https://github.com/galaxyproject/tools-iuc/pull/8975), [#8978](https://github.com/galaxyproject/tools-iuc/pull/8978))
 - **scverse/scanpy**: a clearer error for missing genes ([#4497](https://github.com/scverse/scanpy/pull/4497))
 - **IGS/gEAR**: a single-nucleus RNA-seq dataset type ([#1363](https://github.com/IGS/gEAR/pull/1363))
