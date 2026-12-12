@@ -1,32 +1,13 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Kushal Raj Roy. PhD student in Integrated Biology at the University of Iowa, working on the inner ear with single-nucleus RNA-seq and open-source single-cell tools."/>
+  <img src="./assets/portfolio.svg" width="100%" alt="Animated portfolio of Kushal Raj Roy, PhD student in Integrated Biology at the University of Iowa (Sung Lab), studying the inner ear with single-nucleus RNA-seq. Thesis: cochlear blood-labyrinth barrier atlas, in preparation. Decant: experimental R package for ambient RNA decontamination. 19 merged pull requests across 8 projects. 7 papers in 2026. Also built GeoShift, ReactionForge and the scDblFinder Galaxy tool."/>
 </p>
 
 <p align="center">
-  <img src="./assets/glance.svg" width="100%" alt="At a glance, as of December 2026: 19 merged pull requests, 8 open-source projects, 7 papers in 2026, 1 Galaxy tool authored."/>
-</p>
-
-## Research
-
-<p align="center">
-  <img src="./assets/card-atlas.svg" width="100%" alt="Thesis research, in preparation: a cochlear blood-labyrinth barrier atlas, a single-nucleus RNA-seq map of the inner ear's barrier and immune cells."/>
-</p>
-
-## Software
-
-<p align="center">
-  <a href="https://github.com/kroy3/Decant"><img src="./assets/card-decant.svg" width="100%" alt="Decant, an experimental R package for ambient RNA decontamination in scRNA-seq and snRNA-seq. It models ambient RNA inside the expression model instead of subtracting it."/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kroy3/GeoShift"><img src="./assets/card-geoshift.svg" width="49%" alt="GeoShift, code for an AIP Advances 2026 paper: pretrains an E(3)-equivariant graph network across molecular geometries, then fine-tunes on new molecules from 50 conformations on one GPU."/></a>
-  <a href="https://github.com/kroy3/ReactionForge"><img src="./assets/card-reactionforge.svg" width="49%" alt="ReactionForge, code for an IJCAST 2026 paper: predicts Suzuki-Miyaura reaction yields with calibrated uncertainty. R squared 0.835 on 1,728 held-out reactions."/></a>
-</p>
-
-## Open-source contributions
-
-<p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="19 merged pull requests across 8 projects, December 2026: nf-core/msproteomics 5, nf-core/scdownstream 4, galaxyproject/tools-iuc 4, scverse/scanpy 2, and 1 each in nf-core/modules, nf-core/test-datasets, IGS/gEAR and Genentech/gReLU."/>
+  <a href="https://github.com/kroy3/Decant"><b>Decant</b></a> ·
+  <a href="https://github.com/kroy3/GeoShift"><b>GeoShift</b></a> ·
+  <a href="https://github.com/kroy3/ReactionForge"><b>ReactionForge</b></a> ·
+  <a href="https://orcid.org/0000-0002-4664-7462">ORCID</a> ·
+  <a href="https://linkedin.com/in/kroy3">LinkedIn</a>
 </p>
 
 <details>
@@ -43,14 +24,8 @@
 
 </details>
 
-## Publications
-
-<p align="center">
-  <img src="./assets/publications.svg" width="100%" alt="Seven 2026 papers: three in molecular machine learning, two in omics, one in protein machine learning, one on AI and design."/>
-</p>
-
 <details>
-<summary><b>Full citations and DOIs</b> (click to expand)</summary>
+<summary><b>All 7 papers with DOIs</b> (click to expand)</summary>
 <br/>
 
 - **Cross-Geometry Pretraining for Equivariant Neural Networks: Improving Molecular Property Prediction Under Computational Constraints.** *AIP Advances* 16(10), 105006. [doi](https://doi.org/10.1063/5.0317737) · [code](https://github.com/kroy3/GeoShift)
@@ -62,17 +37,3 @@
 - **Machine Learning Driven Catalyst Selection: Identifying Nickel's Advantage Over Palladium for Suzuki Miyaura Cross Coupling.** *Int. J. Complexity in Applied Science and Technology*, forthcoming. [doi](https://doi.org/10.1504/IJCAST.2026.10079563)
 
 </details>
-
-## Toolbox
-
-<p align="center">
-  <img src="./assets/toolbox.svg" width="100%" alt="Toolbox. Languages: R, Python. Single-cell and stats: Seurat, Scanpy, DESeq2, edgeR. Machine learning: PyTorch. Workflows: Nextflow, nf-core, Galaxy, Snakemake. Compute: HPC/SLURM, Docker, Conda."/>
-</p>
-
-## Get in touch
-
-<p align="center">
-  <a href="https://orcid.org/0000-0002-4664-7462"><img src="./assets/link-orcid.svg" height="56" alt="ORCID 0000-0002-4664-7462"/></a>
-  <a href="https://linkedin.com/in/kroy3"><img src="./assets/link-linkedin.svg" height="56" alt="LinkedIn in/kroy3"/></a>
-  <a href="https://decant.readthedocs.io/en/latest/"><img src="./assets/link-decant.svg" height="56" alt="Decant documentation"/></a>
-</p>
