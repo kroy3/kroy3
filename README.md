@@ -1,26 +1,39 @@
 <p align="center">
-  <img src="./assets/portfolio.svg" width="100%" alt="Animated portfolio of Kushal Raj Roy, PhD student in Integrated Biology at the University of Iowa (Sung Lab), studying the inner ear with single-nucleus RNA-seq. Thesis: cochlear blood-labyrinth barrier atlas, in preparation. Decant: experimental R package for ambient RNA decontamination. 19 merged pull requests across 8 projects. 7 papers in 2026. Also built GeoShift, ReactionForge and the scDblFinder Galaxy tool."/>
+  <img src="./assets/portfolio.svg" width="100%" alt="Animated portfolio of Kushal Raj Roy (Sung Lab), studying the inner ear with single-nucleus RNA-seq. Thesis: cochlear blood-labyrinth barrier atlas, in preparation. Decant: experimental R package for ambient RNA decontamination. 19 merged pull requests across 8 projects. 7 papers in 2026. Also built GeoShift and ReactionForge."/>
 </p>
 
 <p align="center">
   <a href="https://github.com/kroy3/Decant"><b>Decant</b></a> ·
   <a href="https://github.com/kroy3/GeoShift"><b>GeoShift</b></a> ·
   <a href="https://github.com/kroy3/ReactionForge"><b>ReactionForge</b></a> ·
-  <a href="https://orcid.org/0000-0002-4664-7462">ORCID</a> ·
   <a href="https://linkedin.com/in/kroy3">LinkedIn</a>
 </p>
 
 <details>
-<summary><b>All 19 pull requests</b> (click to expand)</summary>
+<summary><b>All 19 merged pull requests</b> (click to expand)</summary>
 <br/>
 
-- **nf-core/msproteomics**: [#37](https://github.com/nf-core/msproteomics/pull/37) one condition per sample in DIA-NN runs · [#34](https://github.com/nf-core/msproteomics/pull/34) one MSstats subject per sample · [#32](https://github.com/nf-core/msproteomics/pull/32) reference-condition contrasts · [#30](https://github.com/nf-core/msproteomics/pull/30), [#31](https://github.com/nf-core/msproteomics/pull/31) SDRF metadata fixes
-- **nf-core/scdownstream**: [#384](https://github.com/nf-core/scdownstream/pull/384) custom CellTypist models · [#394](https://github.com/nf-core/scdownstream/pull/394) gene annotation · [#423](https://github.com/nf-core/scdownstream/pull/423) sex prediction · [#424](https://github.com/nf-core/scdownstream/pull/424) gene regulatory networks
-- **galaxyproject/tools-iuc**: [#8883](https://github.com/galaxyproject/tools-iuc/pull/8883) new scDblFinder tool · [#8977](https://github.com/galaxyproject/tools-iuc/pull/8977) SRA download timeout · [#8975](https://github.com/galaxyproject/tools-iuc/pull/8975) MultiQC · [#8978](https://github.com/galaxyproject/tools-iuc/pull/8978) IQ-TREE dating options
-- **scverse/scanpy**: [#4497](https://github.com/scverse/scanpy/pull/4497) clearer error for missing genes · [#4588](https://github.com/scverse/scanpy/pull/4588) dendrograms with unused categories
-- **nf-core/modules** + **nf-core/test-datasets**: [#13959](https://github.com/nf-core/modules/pull/13959) fmhfunprofiler test · [#2414](https://github.com/nf-core/test-datasets/pull/2414) its demo database
-- **IGS/gEAR**: [#1363](https://github.com/IGS/gEAR/pull/1363) single-nucleus RNA-seq dataset type
-- **Genentech/gReLU**: [#213](https://github.com/Genentech/gReLU/pull/213) safer TF-MoDISco ISM scores
+| Package | PR | Introduced |
+|:--|:--|:--|
+| nf-core/msproteomics | [#37](https://github.com/nf-core/msproteomics/pull/37) | Condition validation |
+| nf-core/msproteomics | [#34](https://github.com/nf-core/msproteomics/pull/34) | BioReplicate defaults |
+| nf-core/msproteomics | [#32](https://github.com/nf-core/msproteomics/pull/32) | Reference contrasts |
+| nf-core/msproteomics | [#31](https://github.com/nf-core/msproteomics/pull/31) | SDRF fractions |
+| nf-core/msproteomics | [#30](https://github.com/nf-core/msproteomics/pull/30) | SDRF modifications |
+| nf-core/scdownstream | [#424](https://github.com/nf-core/scdownstream/pull/424) | GRN inference |
+| nf-core/scdownstream | [#423](https://github.com/nf-core/scdownstream/pull/423) | Sex prediction |
+| nf-core/scdownstream | [#394](https://github.com/nf-core/scdownstream/pull/394) | Gene annotation |
+| nf-core/scdownstream | [#384](https://github.com/nf-core/scdownstream/pull/384) | Custom CellTypist |
+| galaxyproject/tools-iuc | [#8883](https://github.com/galaxyproject/tools-iuc/pull/8883) | scDblFinder tool |
+| galaxyproject/tools-iuc | [#8978](https://github.com/galaxyproject/tools-iuc/pull/8978) | IQ-TREE dating |
+| galaxyproject/tools-iuc | [#8977](https://github.com/galaxyproject/tools-iuc/pull/8977) | SRA timeout |
+| galaxyproject/tools-iuc | [#8975](https://github.com/galaxyproject/tools-iuc/pull/8975) | MultiQC Qualimap |
+| scverse/scanpy | [#4588](https://github.com/scverse/scanpy/pull/4588) | Dendrogram categories |
+| scverse/scanpy | [#4497](https://github.com/scverse/scanpy/pull/4497) | Missing-gene errors |
+| nf-core/modules | [#13959](https://github.com/nf-core/modules/pull/13959) | fmhfunprofiler test |
+| nf-core/test-datasets | [#2414](https://github.com/nf-core/test-datasets/pull/2414) | fmhfunprofiler data |
+| IGS/gEAR | [#1363](https://github.com/IGS/gEAR/pull/1363) | snRNA-seq datasets |
+| Genentech/gReLU | [#213](https://github.com/Genentech/gReLU/pull/213) | ISM attributions |
 
 </details>
 
