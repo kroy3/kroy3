@@ -1,37 +1,44 @@
-# Hi, I'm Kushal 👋
+<p align="center">
+  <img src="./assets/portfolio.svg" width="100%" alt="Animated portfolio of Kushal Raj Roy (Sung Lab), studying the inner ear with single-nucleus RNA-seq. Thesis: cochlear blood-labyrinth barrier atlas, in preparation. Decant: experimental R package for ambient RNA decontamination. 19 merged pull requests across 8 projects. 7 papers in 2026. Also built GeoShift and ReactionForge."/>
+</p>
 
-I'm a PhD student in Integrated Biology at the **University of Iowa**. I study the inner ear with single-nucleus RNA-seq, and I build the open-source tools that analysis needs.
-
-## What I'm working on
-
-- 🧬 **Cochlear blood-labyrinth barrier atlas** (in preparation). This is a single-nucleus RNA-seq map of the inner ear.
-- 🧹 **[Decant](https://github.com/kroy3/Decant)**. This R package models ambient RNA rather than just subtracting it. ([docs](https://decant.readthedocs.io/en/latest/))
-- 🔧 **Open-source contributions** to single-cell tools: nf-core, Galaxy, scverse, and others.
-
-## Projects
-
-| Project | What it does |
-|:--|:--|
-| [Decant](https://github.com/kroy3/Decant) | Corrects ambient RNA contamination in single-cell and single-nucleus data (R) |
-| [GeoShift](https://github.com/kroy3/GeoShift) | Pretrains a geometry-aware neural network so it can learn new molecules from little data ([paper](https://doi.org/10.1063/5.0317737)) |
-| [ReactionForge](https://github.com/kroy3/ReactionForge) | Predicts chemical reaction yields and how confident each prediction is |
-
-## Open-source contributions
-
-19 merged pull requests across 8 projects (as of December 2026):
-
-- **nf-core/scdownstream**: custom CellTypist models ([#384](https://github.com/nf-core/scdownstream/pull/384)), gene annotation ([#394](https://github.com/nf-core/scdownstream/pull/394)), sex prediction ([#423](https://github.com/nf-core/scdownstream/pull/423)), and gene regulatory networks ([#424](https://github.com/nf-core/scdownstream/pull/424))
-- **nf-core/msproteomics**: one condition per sample in DIA-NN runs, with samplesheet conflicts caught at launch ([#37](https://github.com/nf-core/msproteomics/pull/37)), one MSstats subject per sample in DIA experimental designs ([#34](https://github.com/nf-core/msproteomics/pull/34)), MSstats comparisons against a reference condition ([#32](https://github.com/nf-core/msproteomics/pull/32)), and two fixes to the SDRF metadata the pipeline writes ([#30](https://github.com/nf-core/msproteomics/pull/30), [#31](https://github.com/nf-core/msproteomics/pull/31))
-- **nf-core/modules** and **nf-core/test-datasets**: a corrected test for the fmhfunprofiler module ([#13959](https://github.com/nf-core/modules/pull/13959)) and the demo database it runs against ([#2414](https://github.com/nf-core/test-datasets/pull/2414))
-- **galaxyproject/tools-iuc**: a new scDblFinder doublet-detection tool ([#8883](https://github.com/galaxyproject/tools-iuc/pull/8883)), plus fixes and options for SRA downloads, MultiQC, and IQ-TREE ([#8977](https://github.com/galaxyproject/tools-iuc/pull/8977), [#8975](https://github.com/galaxyproject/tools-iuc/pull/8975), [#8978](https://github.com/galaxyproject/tools-iuc/pull/8978))
-- **scverse/scanpy**: a clearer error for missing genes ([#4497](https://github.com/scverse/scanpy/pull/4497)) and dendrograms that handle unused categories ([#4588](https://github.com/scverse/scanpy/pull/4588))
-- **IGS/gEAR**: a single-nucleus RNA-seq dataset type ([#1363](https://github.com/IGS/gEAR/pull/1363))
-- **Genentech/gReLU**: safer handling of TF-MoDISco ISM scores ([#213](https://github.com/Genentech/gReLU/pull/213))
-
-## Publications (2026)
+<p align="center">
+  <a href="https://github.com/kroy3/Decant"><b>Decant</b></a> ·
+  <a href="https://github.com/kroy3/GeoShift"><b>GeoShift</b></a> ·
+  <a href="https://github.com/kroy3/ReactionForge"><b>ReactionForge</b></a> ·
+  <a href="https://linkedin.com/in/kroy3">LinkedIn</a>
+</p>
 
 <details>
-<summary><b>7 papers</b> (click to expand)</summary>
+<summary><b>All 19 merged pull requests</b> (click to expand)</summary>
+<br/>
+
+| Package | PR | Introduced |
+|:--|:--|:--|
+| nf-core/msproteomics | [#37](https://github.com/nf-core/msproteomics/pull/37) | Condition validation |
+| nf-core/msproteomics | [#34](https://github.com/nf-core/msproteomics/pull/34) | BioReplicate defaults |
+| nf-core/msproteomics | [#32](https://github.com/nf-core/msproteomics/pull/32) | Reference contrasts |
+| nf-core/msproteomics | [#31](https://github.com/nf-core/msproteomics/pull/31) | SDRF fractions |
+| nf-core/msproteomics | [#30](https://github.com/nf-core/msproteomics/pull/30) | SDRF modifications |
+| nf-core/scdownstream | [#424](https://github.com/nf-core/scdownstream/pull/424) | GRN inference |
+| nf-core/scdownstream | [#423](https://github.com/nf-core/scdownstream/pull/423) | Sex prediction |
+| nf-core/scdownstream | [#394](https://github.com/nf-core/scdownstream/pull/394) | Gene annotation |
+| nf-core/scdownstream | [#384](https://github.com/nf-core/scdownstream/pull/384) | Custom CellTypist |
+| galaxyproject/tools-iuc | [#8883](https://github.com/galaxyproject/tools-iuc/pull/8883) | scDblFinder tool |
+| galaxyproject/tools-iuc | [#8978](https://github.com/galaxyproject/tools-iuc/pull/8978) | IQ-TREE dating |
+| galaxyproject/tools-iuc | [#8977](https://github.com/galaxyproject/tools-iuc/pull/8977) | SRA timeout |
+| galaxyproject/tools-iuc | [#8975](https://github.com/galaxyproject/tools-iuc/pull/8975) | MultiQC Qualimap |
+| scverse/scanpy | [#4588](https://github.com/scverse/scanpy/pull/4588) | Dendrogram categories |
+| scverse/scanpy | [#4497](https://github.com/scverse/scanpy/pull/4497) | Missing-gene errors |
+| nf-core/modules | [#13959](https://github.com/nf-core/modules/pull/13959) | fmhfunprofiler test |
+| nf-core/test-datasets | [#2414](https://github.com/nf-core/test-datasets/pull/2414) | fmhfunprofiler data |
+| IGS/gEAR | [#1363](https://github.com/IGS/gEAR/pull/1363) | snRNA-seq datasets |
+| Genentech/gReLU | [#213](https://github.com/Genentech/gReLU/pull/213) | ISM attributions |
+
+</details>
+
+<details>
+<summary><b>All 7 papers with DOIs</b> (click to expand)</summary>
 <br/>
 
 - **Cross-Geometry Pretraining for Equivariant Neural Networks: Improving Molecular Property Prediction Under Computational Constraints.** *AIP Advances* 16(10), 105006. [doi](https://doi.org/10.1063/5.0317737) · [code](https://github.com/kroy3/GeoShift)
@@ -43,11 +50,3 @@ I'm a PhD student in Integrated Biology at the **University of Iowa**. I study t
 - **Machine Learning Driven Catalyst Selection: Identifying Nickel's Advantage Over Palladium for Suzuki Miyaura Cross Coupling.** *Int. J. Complexity in Applied Science and Technology*, forthcoming. [doi](https://doi.org/10.1504/IJCAST.2026.10079563)
 
 </details>
-
-## Tools I use
-
-**R** (Seurat, DESeq2, edgeR) · **Python** (Scanpy, PyTorch) · **Workflows** (Nextflow, nf-core, Galaxy, Snakemake) · **Compute** (HPC/SLURM, Docker, Conda)
-
-## Get in touch
-
-[ORCID](https://orcid.org/0000-0002-4664-7462) · [LinkedIn](https://linkedin.com/in/kroy3)
