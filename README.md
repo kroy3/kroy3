@@ -2,19 +2,6 @@
 
 I'm a PhD student in Integrated Biology at the **University of Iowa**. I study the inner ear with single-nucleus RNA-seq, and I build the open-source tools that analysis needs.
 
-## My journey
-
-<p align="center">
-  <img src="./assets/path.svg" width="100%" alt="Sylhet, Bangladesh; BSc Microbiology at Savitribai Phule Pune University; MSc Biochemistry at the University of Houston; PhD in Integrated Biology at the University of Iowa."/>
-</p>
-
-1. **Sylhet, Bangladesh.** This is where I grew up.
-2. **Pune, India: BSc in Microbiology** at Savitribai Phule Pune University. Here I learned biology at the bench: cells, microbes, and how to run an experiment.
-3. **Houston, Texas: MSc in Biochemistry** at the University of Houston. Here I started writing code to answer biological questions. My projects included graph neural networks for chemical reactions, transformers for predicting protein function, and multi-omics in cancer.
-4. **Iowa City, Iowa: PhD in Integrated Biology** (now). I work in the Sung Lab, using single-nucleus RNA-seq to study the cochlea: the blood-labyrinth barrier and the immune cells of the inner ear.
-
-My data kept raising the same problem. In a single-nucleus experiment, background ("ambient") RNA can make one cell type look like another, so I started building tools to deal with it. That's how **Decant** began, and it's why I contribute to the pipelines I use every day.
-
 ## What I'm working on
 
 - 🧬 **Cochlear blood-labyrinth barrier atlas** (in preparation). This is a single-nucleus RNA-seq map of the inner ear.
