@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Thesis research, in preparation: a cochlear blood-labyrinth barrier atlas, a single-nucleus RNA-seq map of the inner ear's barrier and immune cells.">
+<title>Thesis research, in preparation: a cochlear blood-labyrinth barrier atlas, a single-nucleus RNA-seq map of the inner ear's barrier and immune cells.</title>
+<style>
+text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#14B8A6"/></linearGradient><clipPath id="clip"><rect width="1200" height="250" rx="26"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="250" fill="url(#g)"/>
+<circle cx="1160" cy="30" r="110" fill="#FFFFFF" fill-opacity="0.10"/>
+<circle cx="1080" cy="240" r="60" fill="#FFFFFF" fill-opacity="0.08"/>
+<text x="36" y="50" font-size="17" font-weight="700" fill="#FFFFFF" fill-opacity="0.85" letter-spacing="1.5">THESIS RESEARCH · SUNG LAB</text>
+<text x="34" y="98" font-size="38" font-weight="800" fill="#FFFFFF">Cochlear blood-labyrinth barrier atlas</text>
+<rect x="367" y="29" width="132" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.25"/><text x="433" y="49" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">in preparation</text>
+<text x="36" y="140" font-size="21" font-weight="400" fill="#FFFFFF" fill-opacity="0.95">A single-nucleus RNA-seq map of the inner ear: the cells that form the</text><text x="36" y="169" font-size="21" font-weight="400" fill="#FFFFFF" fill-opacity="0.95">blood-labyrinth barrier and the immune cells around them.</text>
+<rect x="36" y="192" width="104" height="32" rx="16" fill="#000000" fill-opacity="0.18"/><text x="88" y="214" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">snRNA-seq</text><rect x="150" y="192" width="87" height="32" rx="16" fill="#000000" fill-opacity="0.18"/><text x="194" y="214" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Cochlea</text><rect x="248" y="192" width="130" height="32" rx="16" fill="#000000" fill-opacity="0.18"/><text x="313" y="214" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Immune cells</text><rect x="387" y="192" width="113" height="32" rx="16" fill="#000000" fill-opacity="0.18"/><text x="444" y="214" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">R · Seurat</text>
+
+</g>
+</svg>
