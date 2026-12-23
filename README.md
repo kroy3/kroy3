@@ -26,9 +26,9 @@ $ cat profile.json | jq .
   ],
   "thesis": "Cochlear blood-labyrinth barrier atlas (in preparation)",
   "open_source": {
-    "merged_upstream_prs": 23,
+    "merged_upstream_prs": 32,
     "projects": 8,
-    "as_of": "2026-12-16"
+    "as_of": "2026-12-23"
   },
   "founder": "Genoproteomics Initiative",
   "status": "Resolving the cochlea one nucleus at a time 🧬"
@@ -136,7 +136,7 @@ profile:
   <img src="https://img.shields.io/github/issues-search?query=author%3Akroy3%20is%3Apr%20is%3Amerged%20-user%3Akroy3&label=merged%20upstream%20PRs&style=flat-square&color=00F5D4&labelColor=050505&logo=github" />
   <img src="https://img.shields.io/badge/Projects-8-00F5D4?style=flat-square&labelColor=050505" />
   <br>
-  <a href="https://github.com/search?q=is%3Apr+author%3Akroy3+is%3Amerged+org%3Anf-core&type=pullrequests"><img src="https://img.shields.io/badge/nf--core-15_merged-24B064?style=flat-square&logo=nextflow&logoColor=white" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Akroy3+is%3Amerged+org%3Anf-core&type=pullrequests"><img src="https://img.shields.io/badge/nf--core-24_merged-24B064?style=flat-square&logo=nextflow&logoColor=white" /></a>
   <a href="https://github.com/galaxyproject/tools-iuc/pulls?q=is%3Apr+author%3Akroy3+is%3Amerged"><img src="https://img.shields.io/badge/galaxyproject-4_merged-2C3143?style=flat-square" /></a>
   <a href="https://github.com/scverse/scanpy/pulls?q=is%3Apr+author%3Akroy3+is%3Amerged"><img src="https://img.shields.io/badge/scverse-2_merged-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
   <a href="https://github.com/IGS/gEAR/pulls?q=is%3Apr+author%3Akroy3+is%3Amerged"><img src="https://img.shields.io/badge/IGS-1_merged-555555?style=flat-square" /></a>
@@ -144,9 +144,9 @@ profile:
 </p>
 
 ```r
-# Merged upstream pull requests, counted 2026-12-16
+# Merged upstream pull requests, counted 2026-12-23
 merged_prs <- c(
-  "nf-core/msproteomics"    = 9,
+  "nf-core/msproteomics"    = 18,
   "nf-core/scdownstream"    = 4,
   "galaxyproject/tools-iuc" = 4,
   "scverse/scanpy"          = 2,
@@ -156,27 +156,36 @@ merged_prs <- c(
   "Genentech/gReLU"         = 1
 )
 sum(merged_prs)
-#> [1] 23
+#> [1] 32
 ```
 
 **Latest merges**
 
-- **nf-core/msproteomics** [#48](https://github.com/nf-core/msproteomics/pull/48): `fragpipe_utils` closure call compiles on Nextflow 26 · *merged 2026-12-16*
-- **nf-core/msproteomics** [#47](https://github.com/nf-core/msproteomics/pull/47): docs pages for four previously undocumented local modules · *merged 2026-12-16*
-- **nf-core/msproteomics** [#45](https://github.com/nf-core/msproteomics/pull/45): configuration section and module pages match the code · *merged 2026-12-16*
-- **nf-core/msproteomics** [#42](https://github.com/nf-core/msproteomics/pull/42): MSstats summary method and feature subset accept only valid values · *merged 2026-12-16*
-- **scverse/scanpy** [#4588](https://github.com/scverse/scanpy/pull/4588): `dendrogram` handles unused categories · *merged 2026-12-11*
+- **nf-core/msproteomics** [#52](https://github.com/nf-core/msproteomics/pull/52): MSstats statistics for label-free FragPipe runs from IonQuant's `MSstats.csv` · *merged 2026-12-23*
+- **nf-core/msproteomics** [#50](https://github.com/nf-core/msproteomics/pull/50): MSstats protein-level summaries and `dataProcess` options (normalization, MBimpute, top-N features) · *merged 2026-12-22*
+- **nf-core/msproteomics** [#51](https://github.com/nf-core/msproteomics/pull/51): IQ contaminant filter matches protein-group accessions · *merged 2026-12-22*
+- **nf-core/msproteomics** [#43](https://github.com/nf-core/msproteomics/pull/43), [#44](https://github.com/nf-core/msproteomics/pull/44), [#40](https://github.com/nf-core/msproteomics/pull/40), [#46](https://github.com/nf-core/msproteomics/pull/46): valid SDRF for fractions, repeated injections, conditions and FragPipe DIA · *merged 2026-12-17*
+- **nf-core/msproteomics** [#39](https://github.com/nf-core/msproteomics/pull/39): explicit `--contrasts` keep condition names as written · *merged 2026-12-17*
 
 <details>
-<summary><b>All 23 merged pull requests</b> (click to expand)</summary>
+<summary><b>All 32 merged pull requests</b> (click to expand)</summary>
 <br/>
 
 | Project | PR | Introduced | Merged |
 |:--|:--|:--|:--|
+| nf-core/msproteomics | [#52](https://github.com/nf-core/msproteomics/pull/52) | FragPipe MSstats statistics | 2026-12-23 |
+| nf-core/msproteomics | [#51](https://github.com/nf-core/msproteomics/pull/51) | IQ contaminant filter | 2026-12-22 |
+| nf-core/msproteomics | [#50](https://github.com/nf-core/msproteomics/pull/50) | MSstats protein-level output | 2026-12-22 |
+| nf-core/msproteomics | [#46](https://github.com/nf-core/msproteomics/pull/46) | SDRF FragPipe DIA | 2026-12-17 |
+| nf-core/msproteomics | [#44](https://github.com/nf-core/msproteomics/pull/44) | SDRF technical replicates | 2026-12-17 |
+| nf-core/msproteomics | [#43](https://github.com/nf-core/msproteomics/pull/43) | SDRF assay names | 2026-12-17 |
+| nf-core/msproteomics | [#40](https://github.com/nf-core/msproteomics/pull/40) | SDRF condition factor | 2026-12-17 |
+| nf-core/msproteomics | [#39](https://github.com/nf-core/msproteomics/pull/39) | MSstats contrast names | 2026-12-17 |
 | nf-core/msproteomics | [#48](https://github.com/nf-core/msproteomics/pull/48) | Nextflow 26 compile test | 2026-12-16 |
 | nf-core/msproteomics | [#47](https://github.com/nf-core/msproteomics/pull/47) | Local module docs | 2026-12-16 |
 | nf-core/msproteomics | [#45](https://github.com/nf-core/msproteomics/pull/45) | Configuration docs | 2026-12-16 |
 | nf-core/msproteomics | [#42](https://github.com/nf-core/msproteomics/pull/42) | MSstats schema values | 2026-12-16 |
+| nf-core/msproteomics | [#41](https://github.com/nf-core/msproteomics/pull/41) | DIA-NN injection run ids | 2026-12-16 |
 | nf-core/msproteomics | [#37](https://github.com/nf-core/msproteomics/pull/37) | Condition validation | 2026-12-09 |
 | nf-core/msproteomics | [#34](https://github.com/nf-core/msproteomics/pull/34) | BioReplicate defaults | 2026-12-09 |
 | nf-core/msproteomics | [#32](https://github.com/nf-core/msproteomics/pull/32) | Reference contrasts | 2026-12-09 |
